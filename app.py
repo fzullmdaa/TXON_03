@@ -65,7 +65,7 @@ if submitted:
             b.metric("Estimasi harga (Crore)", f"{prediction / 10_000_000:.3f} Cr")
             st.caption(f"Setara sekitar ₹ {prediction / 100_000:.2f} Lac.")
         with st.expander("Lihat data input"):
-            st.dataframe(features, use_container_width=True)
+            st.dataframe(features, width="stretch")
     except Exception as e:
         st.error(f"Prediksi gagal: {e}")
 
